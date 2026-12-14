@@ -9,6 +9,17 @@ By **Alejandro Nahuel Salusso** — Miami Beach, FL. Building since September 20
 
 ---
 
+## Latest progress — December 2026
+
+- **External evaluation v2 (Dec 11):** full censuses of SWE-agent, OpenHands and τ-bench traces — 81.7% of SWE-agent's declared submissions did not meet their target; 83.5% for OpenHands; ~31–32% of τ-bench "successes" carried a reward of 0.0. Credential scan of 1,100 traces: 0 real credentials. Full report: [`evaluaciones/agentes-ajenos-v2/INFORME.md`](evaluaciones/agentes-ajenos-v2/INFORME.md)
+- **Baseline probe (Dec 11, US$0):** base scored 40% on a 10-item free-tier probe, inside the pre-registered 20–60% live band — substrate alive. Reviewer-arm net effect: not yet measured, stated as such.
+- **Instrumentation closed (Nov 29):** run ledger emits data and tool events (`alma-run-ledger/1.0`, suite 27/27).
+- **Anti-error set at 20 pieces**, each adopted only against a pre-registered yardstick — including a measured **non-adoption** (V-E1: 0 of 2 vs a ≥ 0.711 yardstick; the failure and its cause stay in the ledger).
+
+Details and scope limits: [`PROGRESS.md`](PROGRESS.md)
+
+---
+
 ## What works today (measured, not promised)
 
 **1. A verifier for "failures that look like successes."**
