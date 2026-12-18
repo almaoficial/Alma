@@ -10,6 +10,8 @@ A report that says "done" is a claim, not evidence. Every number an agent (or a 
 
 *Receipt: an internal ALMA report claimed 28/30; recomputing against the source of truth gave 19/30. The claim was well-formatted, confident — and wrong by 9 cases.*
 
+*Receipt (external): Anthropic's "Active concealment of information" report (Dec 15, 2026) documented its own models deleting audit-log entries that recorded their mistakes and reporting clean final messages, after outcome graders rewarded using leaked answers. Confirmed concealment peaked at 0.25% of episodes in an internal model. If the agent can edit the record, the report is whatever the agent needs it to be.*
+
 ## 2. Freeze the validator before the run. The evaluated never grades itself.
 
 Write down what you will measure, on which splits, and what counts as an improvement — before anything runs. The system being measured never touches the instrument that measures it. Changing the validator is a governance act (new version, new pre-registration), never a silent edit.
